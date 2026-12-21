@@ -61,6 +61,7 @@
                     "commit": "fd73e3d2319da4dae9e9a4912443b573d7a83255",
                     "x-checker-data": {
                         "type": "git",
+                        "is-important": true,
                         "tag-pattern": "^v([\\d.]+)$"
                     }
                 },
