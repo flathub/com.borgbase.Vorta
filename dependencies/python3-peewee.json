@@ -7,8 +7,8 @@
     "sources": [
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/6f/85/8142c26b9942e2993fdcd9163089a8531ac255aecef1ca4cc1b611e8d193/peewee-4.5.3.tar.gz",
-            "sha256": "434576afaf806428a01f84af74c42fde59372c4f6a6eba26d9b5372113344a8a",
+            "url": "https://files.pythonhosted.org/packages/08/59/db244b430e4aa2e8a10ec69955089a8d62eb2a34dd272f622f6901c8fcce/peewee-4.5.5.tar.gz",
+            "sha256": "87e5b50d73371ce4da89a80828b65ec062292ca7336eb3d44f93d3127c739535",
             "x-checker-data": {
                 "type": "pypi",
                 "name": "peewee"
