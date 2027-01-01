@@ -57,8 +57,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/borgbase/vorta",
-                    "tag": "v0.12.2",
-                    "commit": "fd73e3d2319da4dae9e9a4912443b573d7a83255",
+                    "tag": "v0.12.3",
+                    "commit": "d08b78fab9d08bbb389f2c011506cf61b740e558",
                     "x-checker-data": {
                         "type": "git",
                         "is-important": true,
